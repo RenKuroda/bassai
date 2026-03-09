@@ -192,17 +192,13 @@ export default function SiteInfoPage() {
                   <div className="flex bg-white rounded-lg p-0.5 shadow-sm border border-slate-200">
                     <button
                       onClick={() => setViewMode('map')}
-                      className={`px-3 py-1.5 text-xs font-medium rounded-md transition-colors ${
-                        viewMode === 'map' ? 'bg-green-500 text-white' : 'text-slate-600 hover:bg-slate-100'
-                      }`}
+                      className="px-3 py-1.5 text-xs font-medium rounded-md transition-colors bg-green-500 text-white"
                     >
                       地図
                     </button>
                     <button
                       onClick={() => setViewMode('3d')}
-                      className={`px-3 py-1.5 text-xs font-medium rounded-md transition-colors ${
-                        viewMode === '3d' ? 'bg-green-500 text-white' : 'text-slate-600 hover:bg-slate-100'
-                      }`}
+                      className="px-3 py-1.5 text-xs font-medium rounded-md transition-colors text-slate-600 hover:bg-slate-100"
                     >
                       3D
                     </button>
@@ -220,17 +216,13 @@ export default function SiteInfoPage() {
                     <div className="flex bg-white rounded-lg p-0.5 shadow-sm border border-slate-200">
                       <button
                         onClick={() => setViewMode('map')}
-                        className={`px-3 py-1.5 text-xs font-medium rounded-md transition-colors ${
-                          viewMode === 'map' ? 'bg-green-500 text-white' : 'text-slate-600 hover:bg-slate-100'
-                        }`}
+                        className="px-3 py-1.5 text-xs font-medium rounded-md transition-colors text-slate-600 hover:bg-slate-100"
                       >
                         地図
                       </button>
                       <button
                         onClick={() => setViewMode('3d')}
-                        className={`px-3 py-1.5 text-xs font-medium rounded-md transition-colors ${
-                          viewMode === '3d' ? 'bg-green-500 text-white' : 'text-slate-600 hover:bg-slate-100'
-                        }`}
+                        className="px-3 py-1.5 text-xs font-medium rounded-md transition-colors bg-green-500 text-white"
                       >
                         3D
                       </button>
